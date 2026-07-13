@@ -1,0 +1,8 @@
+{
+  "name": "SchemeFinder AI",
+  "description": "An intelligent platform that helps citizens discover government schemes and benefits they are eligible for based on their personal profile.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
